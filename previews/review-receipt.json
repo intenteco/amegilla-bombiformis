@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 122432,
-    "path": "\\\\?\\C:\\github\\eco-intent\\amegilla-bombiformis\\dist\\amegilla-bombiformis.10d",
+    "path": "\\/?/<workspace>/eco-intent/amegilla-bombiformis/dist/amegilla-bombiformis.10d",
     "sha256": "5eebd20a5660115fd87cbecc2efaf73e81452dbcf5e0dc4d590391b56d052aa8"
   },
   "textures": {
