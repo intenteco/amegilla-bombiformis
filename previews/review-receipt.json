@@ -19,7 +19,7 @@
       0.01294500008225441,
       -0.0015349998138844967
     ],
-    "colors": "canonical-SurfaceReading",
+    "colors": "absent-renderer-default",
     "field_representation": "QuantizedMesh",
     "holo_segment_count": 1,
     "lighting": {
@@ -50,8 +50,8 @@
     "screen_space_ao_samples": 12,
     "screen_space_ao_strength": 0.75,
     "shadows_available": true,
-    "tangents": "absent-renderer-derived",
-    "texture_coordinates": "absent",
+    "tangents": "authored",
+    "texture_coordinates": "authored-UV01",
     "triangle_count": 7136,
     "vertex_count": 3654,
     "vertical_tan_half_fov": 0.4142135679721832
@@ -60,16 +60,19 @@
   "schema": "synth.native-10d-preview/v1",
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
-    "bytes": 122432,
-    "path": "\\/?/<workspace>/eco-intent/amegilla-bombiformis/dist/amegilla-bombiformis.10d",
-    "sha256": "5eebd20a5660115fd87cbecc2efaf73e81452dbcf5e0dc4d590391b56d052aa8"
+    "bytes": 1067136,
+    "path": "\\\\?\\C:\\synth-output\\scratch\\ecointent_stage\\amegilla-bombiformis\\subd\\export\\amegilla-bombiformis-pbr.10d",
+    "sha256": "ff74ea2ed3f36e69626a1250f5d780ed6d3c94022e0042c7c54a16697e6fc672"
   },
   "textures": {
-    "status": "no HMC supplied; renderer fallback textures may be used"
+    "auto_discovered": false,
+    "requested": 0,
+    "resident": 0,
+    "status": "no external MAT4 textures referenced"
   },
   "views": [
     {
-      "bytes": 194547,
+      "bytes": 4791548,
       "camera_distance_applied": 0.05000000074505806,
       "camera_distance_requested": 0.049950528889894485,
       "camera_pitch": 0.2800000011920929,
@@ -81,11 +84,11 @@
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
       "height": 2048,
-      "sha256": "808c289a054229c96dfb20e00be24fd674f6e1fa5e7f1ce6d551c082bb4182a4",
+      "sha256": "62a50c4a12ae1b9fa8afdf69afeaab1f7b1afd546c86007a0b0b5cf95b6185bc",
       "width": 2048
     },
     {
-      "bytes": 186127,
+      "bytes": 4840930,
       "camera_distance_applied": 0.05000000074505806,
       "camera_distance_requested": 0.049950528889894485,
       "camera_pitch": 0.11999999731779099,
@@ -97,11 +100,11 @@
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
       "height": 2048,
-      "sha256": "ccc0bb1a2452a23d9e08806b8370ead5c1ad08c17e6122c6805040c12f0558a4",
+      "sha256": "957172357f8a6007b296792a09b9746b17d1d2735c63f325ee6767aaf2de8d2c",
       "width": 2048
     },
     {
-      "bytes": 160913,
+      "bytes": 4765660,
       "camera_distance_applied": 0.05000000074505806,
       "camera_distance_requested": 0.049950528889894485,
       "camera_pitch": 0.11999999731779099,
@@ -113,11 +116,8 @@
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
       "height": 2048,
-      "sha256": "a3590a13085d4dc0ad434c0479b3efb1366c3d432787292636e448446715089a",
+      "sha256": "e774edb315321e1950a9f1df8ec23c6e85efd55a55a9fc4268bdc81987871f29",
       "width": 2048
     }
-  ],
-  "work_packet": "TW-17",
-  "slug": "amegilla-bombiformis",
-  "inspected_by_generator": false
+  ]
 }
