@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 1071936,
-    "path": "\\\\?\\C:\\github\\eco-intent\\amegilla-bombiformis\\dist\\amegilla-bombiformis-pbr.10d",
+    "path": "amegilla-bombiformis/dist/amegilla-bombiformis-pbr.10d",
     "sha256": "25f2dd695496dfd0dfc179f0b2a4ed4ac89dacb11d912476b991d4cb18bf2048"
   },
   "textures": {
     "asset_key": "outputs/amegilla-bombiformis-pbr.10d",
     "auto_discovered": true,
-    "hmc_path": "\\\\?\\C:\\github\\eco-intent\\amegilla-bombiformis\\dist\\amegilla-bombiformis.hmc",
+    "hmc_path": "amegilla-bombiformis/dist/amegilla-bombiformis.hmc",
     "hmc_sha256": "db9c86206a936cc10dee9ecf689ecc8ea2e8e00ffbc97bc62be702c4641229d8",
     "requested": 0,
     "resident": 0
